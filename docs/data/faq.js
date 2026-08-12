@@ -33,7 +33,7 @@ const faqs = [
     id: 'how-much-does-it-cost',
     question: 'How much does it cost?',
     answer:
-      'Nothing! Pitstop will provide free acomodation and food, you can also get travel stripnids to cover the cost of your flight'
+      'Nothing! Pitstop will provide free acomodation and food, you can also get travel stipends to cover the cost of your flight'
   },
   {
     id: 'how-do-i-join',
