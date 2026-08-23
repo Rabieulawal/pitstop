@@ -91,10 +91,10 @@ export default function PitstopPage() {
                       letterSpacing: '0.05em',
                     }}
                   >
-                    <Link href="https://koundinya-git.github.io/Pitstop-Temporary-Draft" {...extProps} sx={{ color: 'inherit', textDecoration: 'none', display: 'flex', alignItems: 'center' }}>
+                    <Link href="/" {...extProps} sx={{ color: 'inherit', textDecoration: 'none', display: 'flex', alignItems: 'center' }}>
                       <Box
                         as="img"
-                        src="/Pitstop-Temporary-Draft/logo.png"
+                        src="/logo.png"
                         alt="Pitstop Logo"
                         sx={{ height: ['30px', '40px'], width: 'auto' }}
                         onError={(e) => {

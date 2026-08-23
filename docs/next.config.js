@@ -7,8 +7,6 @@ module.exports = withMDX({
   images: {
     unoptimized: true,
   },
-  basePath: '/Pitstop-Temporary-Draft',
-  assetPrefix: '/Pitstop-Temporary-Draft/',
   outputFileTracingRoot: monorepoRoot,
   turbopack: {
     root: monorepoRoot
