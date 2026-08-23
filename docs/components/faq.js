@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { Box, Card, Text } from 'theme-ui'
-
+import { useTeam } from './TeamContext'
 const Faq = ({ items }) => {
   const [openId, setOpenId] = useState(items[0]?.id ?? null)
-
+  const { team } = useTeam()
   return (
     <Box as="dl" sx={{ m: 0 }}>
       {items.map(item => {
@@ -16,8 +16,13 @@ const Faq = ({ items }) => {
               p: 0,
               mb: 3,
               overflow: 'hidden',
-              transition: 'box-shadow .125s ease-in-out',
-              ...(isOpen && { boxShadow: 'elevated' })
+              bg: 'rgba(17, 17, 17, 0.8)',
+              border: '1px solid',
+              borderColor: isOpen ? team.color : '#333',
+              borderLeft: '3px solid',
+              borderLeftColor: isOpen ? team.color : '#444',
+              transition: 'all .2s ease-in-out',
+              ...(isOpen && { boxShadow: `0 4px 20px rgba(${team.colorRgb}, 0.15)` })
             }}
           >
             <Text as="dt" sx={{ m: 0 }}>
@@ -36,21 +41,21 @@ const Faq = ({ items }) => {
                   gap: 3,
                   p: 3,
                   bg: 'transparent',
-                  color: 'text',
+                  color: isOpen ? team.color : '#eee',
                   border: 0,
                   fontFamily: 'inherit',
                   fontSize: [2, 3],
                   fontWeight: 'bold',
                   textAlign: 'left',
                   cursor: 'pointer',
-                  transition: 'color .125s ease-in-out',
+                  transition: 'color .15s ease-in-out',
                   ':hover': {
-                    color: 'primary'
+                    color: team.color
                   },
                   ':focus-visible': {
-                    color: 'primary',
+                    color: team.color,
                     outline: 'none',
-                    boxShadow: '0 0 0 2px'
+                    boxShadow: `0 0 0 2px ${team.color}`
                   },
                   '> svg': {
                     flexShrink: 0,
@@ -80,7 +85,6 @@ const Faq = ({ items }) => {
               id={`faq-panel-${item.id}`}
               sx={{
                 m: 0,
-                // generous cap so long answers are never clipped
                 maxHeight: isOpen ? '40rem' : 0,
                 overflow: 'hidden',
                 opacity: isOpen ? 1 : 0,
@@ -91,7 +95,7 @@ const Faq = ({ items }) => {
             >
               <Text
                 as="p"
-                sx={{ m: 0, px: 3, pb: 3, color: 'secondary', fontSize: 2 }}
+                sx={{ m: 0, px: 3, pb: 3, color: '#aaa', fontSize: 2 }}
               >
                 {item.answer}
               </Text>
@@ -102,5 +106,4 @@ const Faq = ({ items }) => {
     </Box>
   )
 }
-
 export default Faq

@@ -15,31 +15,31 @@ const faqs = [
     id: 'hardware-experience',
     question: 'Do I need hardware experience?',
     answer:
-      'Not at all — beginners are absolutely welcome. We’ll provide starter projects, mentors, and a community of builders to help you learn as you go.'
+      "Not at all — beginners are absolutely welcome. We'll provide starter projects, mentors, and a community of builders to help you learn as you go."
   },
   {
     id: 'japan-trip',
     question: 'How does the Japan trip work?',
     answer:
-      'The quilified builders will be will be invited to japan where they will build and  race there go karts '
+      "The top builders will be invited to Japan, where they'll team up, build real go-karts from scratch, and race them on an actual track."
   },
   {
     id: 'what-are-we-building',
-    question: 'What can i build',
+    question: 'What can I build?',
     answer:
-      'Whatever you can dream up in hardware or automotive software: sensor dashboards, go-kart telemetry, custom controllers, LED builds, and more. The sky’s the limit. your project just has to be orignal'
+      "Whatever you can dream up in hardware or automotive software: sensor dashboards, go-kart telemetry, custom controllers, LED builds, and more. The sky's the limit — your project just has to be original."
   },
   {
     id: 'how-much-does-it-cost',
     question: 'How much does it cost?',
     answer:
-      'Nothing! Pitstop will provide free acomodation and food, you can also get travel stipends to cover the cost of your flight'
+      "Nothing! Pitstop will provide free accommodation and food. You can also get travel stipends to cover the cost of your flight."
   },
   {
     id: 'how-do-i-join',
     question: 'How do I join?',
     answer:
-      'Hit the RSVP button up top, then join the Hack Club Slack to meet other builders and stay in the loop. That’s it!'
+      "Hit the RSVP button up top, then join the Hack Club Slack to meet other builders and stay in the loop. That's it!"
   }
 ]
 
