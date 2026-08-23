@@ -9,7 +9,7 @@ export default function Intro({ onStart }) {
 
   useEffect(() => {
     try {
-      const audio = new Audio('/Pitstop-Temporary-Draft/engine-rev.mp3')
+      const audio = new Audio('/engine-rev.mp3')
       audio.volume = 0.8
       audio.preload = 'auto'
       audioRef.current = audio
@@ -290,7 +290,7 @@ export default function Intro({ onStart }) {
         >
           <Box
             as="video"
-            src="/Pitstop-Temporary-Draft/videos/f1.mp4"
+            src="/videos/f1.mp4"
             autoPlay
             muted={false}
             playsInline

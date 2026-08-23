@@ -45,7 +45,7 @@ export default function VideoHero({ children, ...props }) {
             <Box
               as="video"
               ref={videoRef}
-              src={`/Pitstop-Temporary-Draft/videos/${team.id}.mp4`}
+              src={`/videos/${team.id}.mp4`}
               autoPlay
               muted={isMuted}
               loop
