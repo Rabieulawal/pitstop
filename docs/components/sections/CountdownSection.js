@@ -2,7 +2,7 @@ import { Box, Container, Text } from 'theme-ui'
 import { motion } from 'framer-motion'
 import { useTeam } from '../TeamContext'
 import CountdownTimer from '../CountdownTimer'
-const DEADLINE = '2026-12-31T23:59:59Z'
+const RACE_START = '2027-10-10T12:00:00Z'
 export default function CountdownSection() {
   const { team } = useTeam()
   return (
@@ -26,9 +26,9 @@ export default function CountdownSection() {
               mb: 3,
             }}
           >
-            Time until launch
+            Race in
           </Text>
-          <CountdownTimer targetDate={DEADLINE} />
+          <CountdownTimer targetDate={RACE_START} />
         </motion.div>
       </Container>
     </Box>
